@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>
+    <table border="1">
+        <caption>商品資訊</caption>
+        <thead>
+            <tr>
+                <th>商品編號</th>
+                <th>商品名稱</th>
+                <th>規格</th>
+                <th>原價</th>
+                <th>特價</th>
+                <th>庫存</th>
+                <th>評價</th>
+            </tr>
+            <tr>
+                <th>P001</th>
+                <th>無線藍芽耳機</th>
+                <th>黑色/白色</th>
+                <th>$2500</th>
+                <th>$1990</th>
+                <th>25</th>
+                <th>★★★★☆</th>
+            </tr>
+            <tr>
+                <th>P002</th>
+                <th>USB-C 充電線</th>
+                <th>1.5米</th>
+                <th>$499</th>
+                <th>$299</th>
+                <th>50</th>
+                <th>★★★★★</th>
+            </tr>
+            <tr>
+                <th>P003</th>
+                <th>行動電源</th>
+                <th>10000mAh</th>
+                <th>$1200</th>
+                <th>$899</th>
+                <th>12</th>
+                <th>★★★★☆</th>
+            </tr>
+            <tr>        
+                <th>P004</th>
+                <th>手機支架</th>
+                <th>可調式</th>
+                <th>$350</th>
+                <th>$199</th>
+                <th>30</th>
+                <th>★★★☆☆</th>
+            </tr>
+            <tr>
+                <td colspan="5"><strong>總共4項商品</strong></td>
+                <td colspan="2"><strong>限時特惠中</strong></td>
+            </tr>
+        </thead>
+        </p>
+
+        <p>
+    <strong>訂購表單</strong>
+    
+        
+    
+    <fieldset>
+    <legend>商品選擇</legend>
+    選擇商品: <br>
+    
+    <input type="checkbox" id="product1">
+        <label for="product1">
+        無線藍牙耳機 – $1,990
+        </label>
+
+        <select name="color">
+        <option value="black">選擇顏色</option>
+        <option value="black">黑色</option>
+        <option value="white">白色</option>
+        <option value="blue">藍色</option>
+        </select>
+
+        數量：
+        <input type="number" name="quantity" value="1" min="1" max="99">
+        <br>
+    
+    
+    <input type="checkbox"  id="product2">
+        <label for="product2">
+        USB-C 充電線 – $2,490
+        </label>
+       
+        數量：
+        <input type="number" name="quantity" value="1" min="1" max="99">
+        <br>
+
+    <input type="checkbox"  id="product3">
+        <label for="product3">
+        行動電源 – $899
+        </label>
+        數量：
+        <input type="number" name="quantity" value="1" min="1" max="99">
+        <br>
+
+    <input type="checkbox"  id="product4">
+        <label for="product4">  
+        手機支架 – $199
+        </label>
+        數量：
+        <input type="number" name="quantity" value="1" min="1" max="99">
+    </fieldset>
+
+    <fieldset>
+    <legend> 收件人資訊</legend>
+    收件人姓名: <input type="text" name="name" size="20" maxlength="20"> <br>
+    收件人電話: <input type="text" name="phone" size="20" maxlength="20"> <br>
+    電子郵件: <input type="text" name="address" size="20" maxlength="20"> <br>
+    收件地址: <br>
+     <input type="text" name="email" size="50
+     0" maxlength="50"> <br>
+     </fieldset>
+
+     <fieldset>
+    <legend> 配送選項</legend>
+
+    配送方式: <br>
+    <input type="radio" id="home" name="delivery" value="home" checked> 
+    <label for="home">標準宅配 (3-5)個工作天 - 免費</label> <br>
+
+    <input type="radio" id="store" name="delivery" value="store"> 
+    <label for="store">快速宅配 (1-2個工作天) - $100</label> <br>  
+
+    <input type="radio" id="self" name="delivery" value="self">
+    <label for="self">隔日配送 (次日到達) - $200</label> <br>
+
+    希望配送時間: <br>
+    <select name="time">
+        <option value="anytime">不限定</option>
+        <option value="morning">上午 (09:00-12:00)</option>
+        <option value="afternoon">下午 (12:00-18:00)</option>
+        <option value="evening">晚上 (18:00-21:00)</option><br>
+    </select> 
+        </fieldset>
+
+    <fieldset>
+    <legend> 付款方式</legend>
+    <input type="radio" id="credit" name="payment" value="credit" checked> 
+
+    <label for="credit">信用卡付款</label> <br>
+    <input type="radio" id="atm" name="payment" value="atm"> 
+
+    <label for="atm">ATM轉帳</label> <br>
+    <input type="radio" id="cod" name="payment" value="cod">
+    <label for="cod">貨到付款</label> <br>
+    </fieldset> 
+
+    <fieldset>
+    <legend> 其他資訊</legend>
+        
+    優惠券代碼: <input type="text" name="coupon" size="20" maxlength="20"> <br>
+
+    訂購備註: <br>
+    <textarea name="remark" rows="5" cols="50" placeholder="請輸入備註"></textarea> <br>
+
+    <input type= "checkbox" id="subscribe" name="subscribe" checked>
+    <label for="subscribe">我希望收到更多商品資訊即商品優惠</label> <br>
+
+    <input type="checkbox" id="terms" name="terms" >
+    <label for="terms">我已閱讀並同意相關服務條款</label> <br>
+    <input type="submit" value="送出訂單">
+    <input type="reset" value="重新填寫">
+</fieldset>
+</p>
+
+
+</body>
+
+
+
+
+
+
+
+
+
+</html>
